@@ -1,6 +1,6 @@
 # 분석 결과와 검증 범위
 
-**2026년 11월 25일 대회 종료 및 저장소 공개.** 11월 6일 제출 후 1차 심사에서 참가를 마쳤습니다. 참가자 제공 데이터 폐기와 제출본 보존 범위는 [공개·폐기 기록](../.github/PUBLICATION.md), 심사 결과는 [발표 평가 공지](https://aida.kisti.re.kr/competition/main/selectNotice.do?bbsId=BBSMSTR_AAAAAAAAAAAA&nttId=822)에서 확인할 수 있습니다.
+**2026년 11월 25일 대회 종료 및 저장소 공개.** 11월 6일 제출 후 1차 심사에서 참가를 마쳤습니다. 주최 측은 발표 평가 대상과 최종 수상 명단을 별도로 공지했습니다. [발표 평가 공지](https://aida.kisti.re.kr/competition/main/selectNotice.do?bbsId=BBSMSTR_AAAAAAAAAAAA&nttId=822) · [11월 26일 최종 결과](https://aida.kisti.re.kr/competition/main/selectNotice.do?bbsId=BBSMSTR_AAAAAAAAAAAA&nttId=823) · [공개·폐기 기록](../.github/PUBLICATION.md)
 
 [프로젝트 소개](../README.md) · [문서 안내](README.md) · [최종 보고서](delivery/FINAL_ANALYSIS_REPORT.md)
 
@@ -10,7 +10,7 @@
 
 학습 제외 3지점의 노면온도 MAE 평균은 0.978°C이며, 같은 관측쌍에서는 기본 12특성 회귀보다 MAE가 14.6% 낮았습니다. 결빙을 날짜별로 평가한 평균 정밀도는 0.0195, F1은 0.0326에 그쳐 자동 경보에 쓰기 어렵습니다.
 
-추가 계측 기준에 남은 대상은 3구간·2개 범위입니다. 공개 목록의 명목 중첩 64구간과 ±250m 위치 여유를 포함한 81구간을 함께 대조했으며 기존 지정을 모형으로 해제하지 않습니다. 현장 측정 기록은 아직 없으며 계측 효과나 사고 감소 효과도 검증하지 않았습니다.
+추가 계측 후보로 고른 3구간은 2개 연속 범위에 모였습니다. 공개 목록의 명목 중첩 64구간과 ±250m 위치 여유를 포함한 81구간을 함께 대조했으며 기존 지정을 모형으로 해제하지 않습니다. 현장 측정 기록은 아직 없으며 계측 효과나 사고 감소 효과도 검증하지 않았습니다.
 
 ## 제출 당시 완료한 검증
 
