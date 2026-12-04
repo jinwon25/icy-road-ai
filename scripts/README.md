@@ -181,7 +181,7 @@ python scripts/fetch_expanded_asos_inputs.py --screen outputs/private/expanded_i
 python scripts/audit_expanded_icing_inputs.py --screen outputs/private/expanded_icing_regions_20261025_v2 --weather outputs/private/expanded_asos_inputs_20261025_v1 --output outputs/private/expanded_icing_inputs_audit_20261025_v1
 ```
 
-API 수집은 `KMA_AUTH_KEY` 환경 변수 또는 로컬 `secret.env`가 필요하며 인증값은 요청 기록·출력에 남기지 않습니다. CSV 위치 이력은 인증 없이 제공됩니다. 공개 페이지 해석에 쓰는 Beautiful Soup 4.12.3을 포함해 `python -m pip install -r requirements-research.txt`로 연구 의존성을 설치합니다. 선별 설정의 입력 경로와 원본 요청 이력도 필요하므로 원본 없는 clone에서 이 명령을 그대로 재현할 수 있는 것은 아닙니다. 코드 자체 검사는 합성 테스트로 수행합니다.
+API 수집은 `KMA_AUTH_KEY` 환경 변수 또는 로컬 `secret.env`가 필요하며 인증값은 요청 기록·출력에 남기지 않습니다. CSV 위치 이력은 인증 없이 제공됩니다. 공개 페이지 해석에 쓰는 Beautiful Soup 4.12.3을 포함해 `python -m pip install -r requirements-research.txt`로 연구 의존성을 설치합니다. 이 명령을 재현하려면 선별 설정에 지정한 입력과 원본 요청 이력이 필요합니다. 원본이 없는 clone에서는 합성 테스트로 코드를 검사합니다.
 
 기상 파일 확보는 학습 입력 검산이나 독립 성능 평가 완료와 다릅니다. 새 지역의 결측·품질·과거 연결을 확인하고 후보·전체 예측·평가 기준을 고정하기 전 노면 정답을 열지 않습니다.
 

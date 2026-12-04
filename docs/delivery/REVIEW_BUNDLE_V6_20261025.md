@@ -49,7 +49,7 @@ python scripts/review_submission_bundle.py --smoke --output local_review/smoke.j
 
 새 PDF는 두 페이지를 렌더링해 실제 글자·표·여백·페이지 수를 확인했습니다. PDF 생성 입력의 해시와 검수 기록을 `validation/v6_brief_source.json`, `validation/v6_brief_visual.json`에 넣습니다. 기존 보고서를 덮어쓰지 않습니다.
 
-첫 패키지 검증은 제한된 실행 환경에서 노트북 커널 연결이 진행되지 않아 중단했습니다. 로컬 Jupyter 통신이 가능한 환경에서 같은 노트북의 5개 코드 셀이 통과했고, 파일별 재시도 이름을 사용해 전체 검증을 다시 수행했습니다. 이전 예측·로그는 덮어쓰지 않습니다. 최종 예측·노트북 로그와 환경별 시도 기록은 `validation/v6_prediction.log`, `validation/v6_notebook.log`, `validation/v6_execution_environment.json`으로 포함합니다.
+첫 패키지 검증은 실행 환경의 제한으로 노트북 커널에 연결할 수 없어 중단했습니다. 로컬 Jupyter 통신이 가능한 환경에서 같은 노트북의 5개 코드 셀이 통과했고, 파일별 재시도 이름을 사용해 전체 검증을 다시 수행했습니다. 이전 예측·로그는 덮어쓰지 않습니다. 최종 예측·노트북 로그와 환경별 시도 기록은 `validation/v6_prediction.log`, `validation/v6_notebook.log`, `validation/v6_execution_environment.json`으로 포함합니다.
 
 묶음 검증은 v5에서 보존할 파일 전부의 해시를 대조하고, Markdown의 표·내부 링크, 새 검사 명령의 예측·노트북 실행, 이전 보호 봉인 47+549개와 새 4지역 평가의 보존을 확인합니다. 상세 결과는 묶음의 `validation/v6_delivery.json`, ZIP 전체 파일 대조는 옆의 `.receipt.json`에 기록합니다. 파일 목록과 각 해시는 ZIP 내부 `manifest.json`에서 확인합니다. 해시는 파일의 변경 여부를 확인하는 수단이며 외부 전자서명은 아닙니다.
 

@@ -28,7 +28,7 @@ python -m pip install -r requirements-notebook.txt
 python scripts/review_submission_bundle.py --smoke --output local_review/reviewer.json
 ```
 
-검사는 파일 해시, 포함 기준 예측 144행과의 일치, 노트북 실행을 확인한다. 패키지 설치 이후에는 포함 자료로 실행하며 외부 예측 API나 키가 필요하지 않다. 전체 연구 탐색의 입력까지 모두 포함된 것은 아니다. 검사의 실제 로그는 `validation/v11_delivery.json`과 연결된 파일에서 확인한다.
+검사에서는 파일 해시를 대조하고 예측 결과가 패키지에 담긴 기준 예측 144행과 일치하는지 확인한다. 노트북도 실행한다. 패키지 설치 이후에는 포함 자료로 실행하며 외부 예측 API나 키가 필요하지 않다. 연구 후보를 탐색할 때 쓰던 입력 중 일부는 패키지에 없다. 검사의 실제 로그는 `validation/v11_delivery.json`과 연결된 파일에서 확인한다.
 
 ## 검토할 질문과 답
 

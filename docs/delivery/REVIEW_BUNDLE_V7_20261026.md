@@ -41,7 +41,7 @@ python scripts/review_submission_bundle.py --smoke --output local_review/smoke.j
 
 현재 PDF의 SHA-256은 `f8e17e0824c1b70baa7d3ad8d84062720c4f9827e6db41bc927646e252d51c28`이며 378,376바이트이다. PDF 생성 원고와 묶음 Markdown은 같은 문장이다. Git의 CRLF/LF 정규화에 따른 바이트 차이는 `validation/v7_manuscript_equivalence.json`에서 구별한다. 압축 파일의 최종 크기·SHA-256·전체 구성원 검사는 상위 폴더 `submission_candidate_20261026_v7.receipt.json`을 기준으로 한다.
 
-첫 묶음 검증 후 기존 노트북의 과거 보고서 연결을 발견하였다. 초기 검증은 `validation/v7_delivery_before_notebook_refresh.json`으로 보존하고, 설명을 바꾼 새 노트북과 현재 PDF를 반영하여 최종 검사를 다시 수행하였다. 성능표·모델·예측을 수정한 작업은 아니다.
+첫 묶음을 검증한 뒤 기존 노트북이 과거 보고서에 연결된 것을 확인하였다. 초기 검증은 `validation/v7_delivery_before_notebook_refresh.json`으로 보존하고, 설명을 바꾼 새 노트북과 현재 PDF를 반영하여 최종 검사를 다시 수행하였다. 성능표·모델·예측을 수정한 작업은 아니다.
 
 기존 사용자 미커밋 문서와 로그를 보존하며 묶음에는 Git 인덱스의 문서를 사용한다. 타 대회의 참고 PDF는 묶음·저장소에 포함하지 않는다. 원자료·모델·전체 예측·ZIP·인증정보는 GitHub 반영 대상에서 제외한다. AI 지원 기록은 유지하고 참가자의 직접 검토를 대신했다고 표현하지 않는다.
 

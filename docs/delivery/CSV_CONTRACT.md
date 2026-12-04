@@ -2,7 +2,7 @@
 
 고정 후보의 결과를 일반 CSV로 읽고 검산하기 위한 프로젝트 자체 규약입니다. 공식 고정 템플릿으로 주장하지 않습니다. 기존 생성기는 [export_delivery_tables.py](../../scripts/export_delivery_tables.py), 확장 후보 생성기는 [export_extended_delivery_tables.py](../../scripts/export_extended_delivery_tables.py), 집계 코드는 [delivery_tables.py](../../src/delivery_tables.py)입니다.
 
-확장 v3의 규약은 `manifest.json`의 `development_scope=extended_two_winter`입니다. `estimated_road_temp_c`는 새 기상·열 이력 모델의 온도이고, `icing_reference_temperature_c`는 유지한 v2 결빙 판정에 실제 사용한 온도입니다. 따라서 `predicted_ice`를 새 온도 하나로 역산하지 않습니다. 결빙 채택 기준을 통과한 새 분류기가 없어 기존 결빙 판정을 유지한 경우의 계약입니다. 모델 간 차이를 감추지 않고 10분 CSV·데모에 두 온도를 함께 제공합니다. v3 최종 생성·검증 여부는 해당 폴더의 검증 영수증으로 확인합니다.
+확장 v3의 규약은 `manifest.json`의 `development_scope=extended_two_winter`입니다. `estimated_road_temp_c`는 새 기상·열 이력 모델의 온도이고, `icing_reference_temperature_c`는 유지한 v2 결빙 판정에 실제 사용한 온도입니다. 새 분류기가 채택 기준을 통과하지 못해 기존 결빙 판정을 유지했습니다. 그래서 새 온도만으로 `predicted_ice`를 역산하지 않습니다. 10분 CSV와 데모에는 두 온도를 함께 표시합니다. v3 최종 생성·검증 여부는 해당 폴더의 검증 영수증으로 확인합니다.
 
 10월 24일 v2 후보는 두 겨울 온도 모델로 갱신했습니다. `manifest.json`의 `development_scope=two_winter`를 확인합니다. 개발 일별표는 51,840행이며 `current`는 새 고정 온도·수분 규칙, `previous_first_winter`는 동일 실험의 첫 겨울 재적합 대조군, `asos_air_temp_le_zero`는 기온 기준선, `learned_nested_selected`는 미채택 중첩 분류 선택, `always_one/always_zero`는 상수 기준선입니다. `f1_fixed_population`은 미정의 지점을 선택용 0으로 둔 전체 지점 평균이며 공식 미정의 지점 규약으로 주장하지 않습니다. 이전 v1의 first_winter 지표와 혼합하지 않습니다. [범위·결과·한계](AWARD_UPGRADE_20261024.md)
 
